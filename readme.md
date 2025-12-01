@@ -1,6 +1,6 @@
 # smrs(student rec man sys)
-## smrs
-### smrs
+## Application
+
 
 **Add_student**
 *search*
